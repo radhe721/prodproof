@@ -1,0 +1,21 @@
+{
+  "description": "Checks every file Claude writes and every command it runs for leaked keys, open databases and unsafe password or SQL code.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit|NotebookEdit|Bash|PowerShell|mcp__.*[sS]upabase.*__(apply_migration|execute_sql)",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": [
+              "${CLAUDE_PLUGIN_ROOT}/scripts/guard.mjs"
+            ],
+            "timeout": 30,
+            "statusMessage": "ProdProof is checking this step"
+          }
+        ]
+      }
+    ]
+  }
+}
