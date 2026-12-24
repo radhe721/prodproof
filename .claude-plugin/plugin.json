@@ -1,0 +1,26 @@
+{
+  "name": "prodproof",
+  "displayName": "ProdProof",
+  "version": "1.0.0",
+  "description": "Helps Claude Code build apps that are ready for real users. Blocks leaked API keys and open databases before they are written, and checks your app against 32 launch rules. Runs locally.",
+  "author": {
+    "name": "radhe721",
+    "url": "https://github.com/radhe721"
+  },
+  "license": "MIT",
+  "keywords": [
+    "production-ready",
+    "security",
+    "secrets",
+    "api-keys",
+    "supabase",
+    "firebase",
+    "rls",
+    "hooks",
+    "vibe-coding",
+    "launch-checklist"
+  ],
+  "homepage": "https://github.com/radhe721/prodproof#readme",
+  "repository": "https://github.com/radhe721/prodproof",
+  "icon": "./assets/icon.png"
+}
