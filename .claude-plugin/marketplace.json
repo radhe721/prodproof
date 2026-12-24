@@ -1,0 +1,16 @@
+{
+  "name": "prodproof",
+  "description": "ProdProof: helps Claude Code build apps that are ready for real users.",
+  "owner": {
+    "name": "radhe721",
+    "url": "https://github.com/radhe721"
+  },
+  "plugins": [
+    {
+      "name": "prodproof",
+      "source": "./",
+      "description": "Blocks leaked keys and open databases as Claude Code works, and checks your app against 32 launch rules.",
+      "category": "security"
+    }
+  ]
+}
