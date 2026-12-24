@@ -93,7 +93,6 @@ If a key was already in git or on a live site, replace it at the provider. Delet
 ## Develop
 
 ```
-node --test tests/guard.test.mjs tests/check.test.mjs
 claude plugin validate . --strict
 claude --plugin-dir .
 ```
